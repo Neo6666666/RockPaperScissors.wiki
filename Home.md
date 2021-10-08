@@ -5,16 +5,17 @@ Welcome to the RockPaperScissors wiki!
 ***
 
 ADD_USERS - send all connected users to newcome user.   
+
+`{
+    'content_type': 'ADD_USERS',
+    'users': [
+        {'id': int,
+        'username': str,
+        'status': 'Active'|'In Game'|'Offline'}
+    ]
+}
 `
-``{``
-    ``'content_type': 'ADD_USERS',``
-    ``'users': [``
-        ``{'id': int,``
-        ``'username': str,``
-        ``'status': 'Active'|'In Game'|'Offline'}``
-    ``]``
-``}``
-`
+
 
 ***
 
