@@ -69,7 +69,7 @@ ROOM_ACCEPT - sent to backend to start game. Cause start a game.
 `
  { accepted: bool }
 `
-
+***
 CLOSE_ROOM - sent to backend to close room. 
 `
 {
@@ -77,6 +77,11 @@ CLOSE_ROOM - sent to backend to close room.
     'room_id': str,  
 }
 `
+
+
+***
+
+
 ROOM_CLOSED - sent to room host. Inflict to close room on reject or time expire. 
 `
 {
