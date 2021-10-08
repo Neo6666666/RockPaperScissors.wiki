@@ -65,9 +65,22 @@ ROOM_AWAIT - send to invited (guest) user.
 
 ***
 
-ROOM_ACCEPT - sent to backend to start game.
+ROOM_ACCEPT - sent to backend to start game. Cause start a game.
 `
  { accepted: bool }
 `
 
-ROOM_CLOSED - sent to backend to close room.
+CLOSE_ROOM - sent to backend to close room. 
+`
+{
+    'content_type': 'CLOSE_ROOM',
+    'room_id': str,  
+}
+`
+ROOM_CLOSED - sent to room host. Inflict to close room on reject or time expire. 
+`
+{
+    'content_type': 'ROOM_CLOSED',
+    'room_id': str,  
+}
+`
