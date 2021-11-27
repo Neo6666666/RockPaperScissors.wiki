@@ -62,6 +62,7 @@ ROOM_AWAIT - send to invited (guest) user.
     {
         'content_type': 'ROOM_AWAIT',
         'host_username': str,
+        'host_username': int,
         'room_id': str,  
     }
 
